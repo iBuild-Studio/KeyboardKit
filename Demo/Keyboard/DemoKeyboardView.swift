@@ -39,7 +39,13 @@ struct DemoKeyboardView: View {
                 $0.view.opacity(isToolbarToggled ? 0 : 1)   // Hide keys when the toolbar is toggled
             },
             collapsedView: { $0.view },
-            emojiKeyboard: { $0.view },
+            emojiKeyboard: { params in
+                AIEmojiCategoryKeyboard(selection: .smileysAndPeople,
+                                        actionHandler: services.actionHandler,
+                                        keyboardContext: state.keyboardContext,
+                                        calloutContext: state.calloutContext,
+                                        style: params.style)
+            },
             toolbar: { params in                            // All view builders have parameters
                 if isTextInputActive {
                     DemoTextInputToolbar(

@@ -7,6 +7,13 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		37C7DC5E2EA0E63600A76B6A /* AIEmojiKeyboardItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37C7DC5A2EA0E63600A76B6A /* AIEmojiKeyboardItem.swift */; };
+		37C7DC5F2EA0E63600A76B6A /* EmojiCategoryTitle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37C7DC5C2EA0E63600A76B6A /* EmojiCategoryTitle.swift */; };
+		37C7DC602EA0E63600A76B6A /* AIEmojiCategoryKeyboardMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37C7DC582EA0E63600A76B6A /* AIEmojiCategoryKeyboardMenu.swift */; };
+		37C7DC612EA0E63600A76B6A /* EmojiCategoryKeyboard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37C7DC5B2EA0E63600A76B6A /* EmojiCategoryKeyboard.swift */; };
+		37C7DC622EA0E63600A76B6A /* AIEmojiKeyboard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37C7DC592EA0E63600A76B6A /* AIEmojiKeyboard.swift */; };
+		37C7DD082EA0E6DC00A76B6A /* KeyboardThemeStandard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37C7DD072EA0E6DA00A76B6A /* KeyboardThemeStandard.swift */; };
+		37C7DD0A2EA0EF9C00A76B6A /* KeyboardThemesPreviewItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37C7DD092EA0EF9B00A76B6A /* KeyboardThemesPreviewItemView.swift */; };
 		A921152625D58A94003510D9 /* DemoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A921152525D58A94003510D9 /* DemoApp.swift */; };
 		A921152825D58A94003510D9 /* HomeScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = A921152725D58A94003510D9 /* HomeScreen.swift */; };
 		A921152A25D58A96003510D9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A921152925D58A96003510D9 /* Assets.xcassets */; };
@@ -59,6 +66,13 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		37C7DC582EA0E63600A76B6A /* AIEmojiCategoryKeyboardMenu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIEmojiCategoryKeyboardMenu.swift; sourceTree = "<group>"; };
+		37C7DC592EA0E63600A76B6A /* AIEmojiKeyboard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIEmojiKeyboard.swift; sourceTree = "<group>"; };
+		37C7DC5A2EA0E63600A76B6A /* AIEmojiKeyboardItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIEmojiKeyboardItem.swift; sourceTree = "<group>"; };
+		37C7DC5B2EA0E63600A76B6A /* EmojiCategoryKeyboard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmojiCategoryKeyboard.swift; sourceTree = "<group>"; };
+		37C7DC5C2EA0E63600A76B6A /* EmojiCategoryTitle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmojiCategoryTitle.swift; sourceTree = "<group>"; };
+		37C7DD072EA0E6DA00A76B6A /* KeyboardThemeStandard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardThemeStandard.swift; sourceTree = "<group>"; };
+		37C7DD092EA0EF9B00A76B6A /* KeyboardThemesPreviewItemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardThemesPreviewItemView.swift; sourceTree = "<group>"; };
 		A921152225D58A94003510D9 /* Demo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Demo.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		A921152525D58A94003510D9 /* DemoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoApp.swift; sourceTree = "<group>"; };
 		A921152725D58A94003510D9 /* HomeScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeScreen.swift; sourceTree = "<group>"; };
@@ -104,6 +118,27 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		37C7DC5D2EA0E63600A76B6A /* AIEmojiKeyboard */ = {
+			isa = PBXGroup;
+			children = (
+				37C7DC582EA0E63600A76B6A /* AIEmojiCategoryKeyboardMenu.swift */,
+				37C7DC592EA0E63600A76B6A /* AIEmojiKeyboard.swift */,
+				37C7DC5A2EA0E63600A76B6A /* AIEmojiKeyboardItem.swift */,
+				37C7DC5B2EA0E63600A76B6A /* EmojiCategoryKeyboard.swift */,
+				37C7DC5C2EA0E63600A76B6A /* EmojiCategoryTitle.swift */,
+			);
+			path = AIEmojiKeyboard;
+			sourceTree = "<group>";
+		};
+		37C7DD062EA0E69A00A76B6A /* Themes */ = {
+			isa = PBXGroup;
+			children = (
+				37C7DD092EA0EF9B00A76B6A /* KeyboardThemesPreviewItemView.swift */,
+				37C7DD072EA0E6DA00A76B6A /* KeyboardThemeStandard.swift */,
+			);
+			path = Themes;
+			sourceTree = "<group>";
+		};
 		A921151925D58A94003510D9 = {
 			isa = PBXGroup;
 			children = (
@@ -199,6 +234,8 @@
 		A99A1F072E640E130014973F /* Keyboard */ = {
 			isa = PBXGroup;
 			children = (
+				37C7DD062EA0E69A00A76B6A /* Themes */,
+				37C7DC5D2EA0E63600A76B6A /* AIEmojiKeyboard */,
 				A99A1EF92E640E130014973F /* Assets */,
 				A99A1EFB2E640E130014973F /* Services */,
 				A99A1EFF2E640E130014973F /* Sheets */,
@@ -356,12 +393,19 @@
 			buildActionMask = 2147483647;
 			files = (
 				A99A1F0A2E640E130014973F /* DemoActionHandler.swift in Sources */,
+				37C7DD0A2EA0EF9C00A76B6A /* KeyboardThemesPreviewItemView.swift in Sources */,
 				A99A1F0B2E640E130014973F /* DemoSheet.swift in Sources */,
 				A99A1F0C2E640E130014973F /* FullDocumentContextSheet.swift in Sources */,
 				A99A1F142E640E2B0014973F /* KeyboardApp+Demo.swift in Sources */,
 				A99A1F0D2E640E130014973F /* HostAppInfoSheet.swift in Sources */,
 				A99A1F0E2E640E130014973F /* DemoKeyboardMenu.swift in Sources */,
 				A99A1F0F2E640E130014973F /* DemoKeyboardView.swift in Sources */,
+				37C7DC5E2EA0E63600A76B6A /* AIEmojiKeyboardItem.swift in Sources */,
+				37C7DC5F2EA0E63600A76B6A /* EmojiCategoryTitle.swift in Sources */,
+				37C7DC602EA0E63600A76B6A /* AIEmojiCategoryKeyboardMenu.swift in Sources */,
+				37C7DC612EA0E63600A76B6A /* EmojiCategoryKeyboard.swift in Sources */,
+				37C7DC622EA0E63600A76B6A /* AIEmojiKeyboard.swift in Sources */,
+				37C7DD082EA0E6DC00A76B6A /* KeyboardThemeStandard.swift in Sources */,
 				A99A1F102E640E130014973F /* DemoTextInputToolbar.swift in Sources */,
 				A99A1F112E640E130014973F /* DemoToolbar.swift in Sources */,
 				A99A1F122E640E130014973F /* KeyboardKit+Demo.swift in Sources */,

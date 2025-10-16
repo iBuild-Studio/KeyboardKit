@@ -56,6 +56,8 @@ class KeyboardViewController: KeyboardInputViewController {
         // ⚠️ Don't call `super.viewWillSetupKeyboardView()`.
         // super.viewWillSetupKeyboardView()
 
+        state.themeContext.setCurrentTheme(KeyboardTheme.aestheticTheme)
+        
         // Set up a custom, demo-specific keyboard view.
         setupKeyboardView { /*[weak self]*/ controller in
 
