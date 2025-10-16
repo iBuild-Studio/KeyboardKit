@@ -29,7 +29,7 @@ public extension KeyboardTheme {
     ///   - buttonStyles: The override styles to apply to certain button types, by default `empty`.
     ///   - autocompleteToolbarStyle: The style to apply to autocomplete toolbars, by default `nil`.
     ///   - calloutStyle: The style to apply to callouts, by default `nil`.
-    init(id: UUID? = nil, name: String, collectionName: String, author: KeyboardKit.KeyboardTheme.Author? = nil, backgroundStyle: KeyboardKit.Keyboard.Background? = nil, foregroundColor: Color? = nil, buttonStyles: [KeyboardKit.KeyboardTheme.ButtonType : KeyboardKit.Keyboard.ButtonStyle] = [:], autocompleteToolbarStyle: KeyboardKit.Autocomplete.ToolbarStyle? = nil, calloutStyle: KeyboardKit.KeyboardCallout.CalloutStyle? = nil) {
+    public init(id: UUID? = nil, name: String, collectionName: String, author: KeyboardKit.KeyboardTheme.Author? = nil, backgroundStyle: KeyboardKit.Keyboard.Background? = nil, foregroundColor: Color? = nil, buttonStyles: [KeyboardKit.KeyboardTheme.ButtonType : KeyboardKit.Keyboard.ButtonStyle] = [:], autocompleteToolbarStyle: KeyboardKit.Autocomplete.ToolbarStyle? = nil, calloutStyle: KeyboardKit.KeyboardCallout.CalloutStyle? = nil) {
         self.id = id ?? UUID()
         self.name = name
         self.collectionName = collectionName
